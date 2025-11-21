@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilo base para el fondo */
+body {
+  @apply bg-gray-50 text-gray-900;
+}
